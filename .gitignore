@@ -1,0 +1,4 @@
+honeypot_memory.db
+honeypot.log
+__pycache__/
+*.pyc
